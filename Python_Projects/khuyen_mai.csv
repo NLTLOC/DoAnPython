@@ -1,0 +1,9 @@
+﻿Ma_km,Ten_km,Giam_gia,Ngay_bat_dau,Ngay_ket_thuc,So_tien_toi_thieu,Giam_gia_toi_da,So_lan_su_dung_toi_da,So_lan_da_su_dung,Trang_thai
+KM001,Giảm 10% cuối tuần,10.00,2026-04-01,2026-12-31,200000.00,100000.00,,0,active
+KM002,Khách VIP giảm 15%,15.00,2026-01-01,2026-12-31,500000.00,200000.00,100,23,active
+KM003,Flash sale Tết 2026,20.00,2026-01-25,2026-02-02,300000.00,150000.00,200,200,expired
+KM004,Khai trương cơ sở 2,10.00,2026-05-15,2026-06-15,0.00,,,0,inactive
+KM005,Sinh nhật nhà hàng -12%,12.00,2026-04-01,2026-04-30,150000.00,80000.00,500,147,active
+KM006,Happy hour 14h-17h,8.00,2026-01-01,2026-12-31,100000.00,50000.00,,312,active
+KM007,Giảm 5% đơn đầu tiên,5.00,2026-01-01,2026-12-31,0.00,30000.00,,89,active
+KM008,Sale 8/3 phái đẹp,20.00,2026-03-08,2026-03-08,0.00,100000.00,300,300,expired
